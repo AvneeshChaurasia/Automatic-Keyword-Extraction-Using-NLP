@@ -24,6 +24,16 @@ The application is developed using Streamlit, providing a simple and interactive
 - **TXT Export:** Download extracted keywords in text format.
 - **Interactive Interface:** Simple and user-friendly Streamlit application.
 
+## 📸 Application Results
+
+### Result 1 – Keyword Extraction Interface
+
+![Keyword Extraction Result 1](Screenshots/result1.png)
+
+### Result 2 – Extracted Keywords and Scores
+
+![Keyword Extraction Result 2](Screenshots/result2.png)
+
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
@@ -90,16 +100,6 @@ streamlit run app.py
 ```
 
 The application will open in your default browser.
-
-## 📸 Application Results
-
-### Result 1 – Keyword Extraction Interface
-
-![Keyword Extraction Result 1](Screenshots/result1.png)
-
-### Result 2 – Extracted Keywords and Scores
-
-![Keyword Extraction Result 2](Screenshots/result2.png)
 
 ## 📥 Export Options
 
