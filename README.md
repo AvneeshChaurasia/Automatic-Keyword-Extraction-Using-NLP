@@ -95,11 +95,11 @@ The application will open in your default browser.
 
 ### Result 1 – Keyword Extraction Interface
 
-![Keyword Extraction Result 1](Images/result1.png)
+![Keyword Extraction Result 1](Screenshots/result1.png)
 
 ### Result 2 – Extracted Keywords and Scores
 
-![Keyword Extraction Result 2](Images/result2.png)
+![Keyword Extraction Result 2](Screenshots/result2.png)
 
 ## 📥 Export Options
 
